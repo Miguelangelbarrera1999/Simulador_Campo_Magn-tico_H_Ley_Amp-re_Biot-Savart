@@ -1,0 +1,9 @@
+numpy>=1.24
+matplotlib>=3.7
+
+# tkinter forma parte de la librería estándar de Python y no se instala con pip.
+# En Windows/macOS ya viene incluido con el instalador oficial de Python.
+# En Linux, si falta, instálalo con el gestor de paquetes de tu distro, p. ej.:
+#   Ubuntu/Debian:  sudo apt install python3-tk
+#   Fedora:         sudo dnf install python3-tkinter
+#   Arch:           sudo pacman -S tk
